@@ -5,7 +5,7 @@ _Use Git version control to work on a game using command line (CLI) and VS Code.
 ## Welcome
 
 - **Who is this for**: Beginner developers who want to learn Git version control
-- **What you'll learn**: Fundamental Git concepts including commits, branches, history, and collaboration basics
+- **What you'll learn**: Fundamental Git concepts including commits, branches, and history, plus how GitHub hosts repositories and supports collaboration
 - **What you'll build**: You'll create a Git repository, add a sample code, then develop some simple features.
 - **Prerequisites**:
 
@@ -22,7 +22,7 @@ In this exercise, you will:
 1. Create your first repository and make commits.
 1. View project history and compare file changes.
 1. Work with branches to experiment safely.
-1. Learn about Git collaboration concepts.
+1. Explore GitHub repositories and issues, and learn how they support collaboration.
 
 ### How to start this exercise
 
